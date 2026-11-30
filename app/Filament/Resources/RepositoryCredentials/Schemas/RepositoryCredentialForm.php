@@ -32,7 +32,7 @@ class RepositoryCredentialForm
                 ->default(CodespaceProviderEnum::GITHUB->value)
                 ->prefixIcon(fn ($state) => CodespaceProviderEnum::tryFrom((string) $state)?->icon() ?? 'icon-git')
                 ->options(CodespaceProviderEnum::asSelectableArray())
-                ->reactive()
+                ->live()
                 ->afterStateUpdated(fn (callable $set) => $set('username', null)),
 
             TextInput::make('domain')
