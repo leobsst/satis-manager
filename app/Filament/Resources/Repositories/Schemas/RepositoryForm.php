@@ -26,7 +26,7 @@ class RepositoryForm
                     ->selectablePlaceholder(false)
                     ->default(CodespaceProviderEnum::GITHUB->value)
                     ->prefixIcon(fn ($state) => CodespaceProviderEnum::tryFrom($state)->icon())
-                    ->reactive()
+                    ->live()
                     ->partiallyRenderComponentsAfterStateUpdated([
                         'provider',
                         'vendor',
