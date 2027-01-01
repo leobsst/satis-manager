@@ -63,7 +63,6 @@ return [
         'satis' => [
             'driver' => 'local',
             'root' => storage_path('app/satis'),
-            'serve' => true,
             'throw' => false,
             'report' => false,
         ],
