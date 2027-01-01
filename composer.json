@@ -5,7 +5,7 @@
     "keywords": ["laravel", "framework", "LEOBSST", "B.L.A.M. PRODUCTION", "Satis", "Manager", "Filament", "git"],
     "license": "MIT",
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "althinect/filament-spatie-roles-permissions": "^3.0",
         "composer/satis": "^3.0",
         "filament/filament": "^4.17.1",

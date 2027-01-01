@@ -9,7 +9,7 @@
   <a href="https://github.com/leobsst/satis-manager/actions?query=workflow%3Arun-tests+branch%3A1.x"><img src="https://img.shields.io/github/actions/workflow/status/leobsst/satis-manager/run-tests.yml?branch=1.x&label=tests&style=flat-square" alt="GitHub Tests Action Status"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License"></a>
   <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-12.0-FF2D20?logo=laravel" alt="Laravel"></a>
-  <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-8.2+-777BB4?logo=php" alt="PHP"></a>
+  <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-8.3+-777BB4?logo=php" alt="PHP"></a>
 </p>
 
 ## About Satis Manager
@@ -76,7 +76,7 @@ Perfect for teams and organizations that need to:
 
 ## Requirements
 
-- PHP >= 8.2
+- PHP >= 8.3
 - Composer
 - Node.js & NPM
 - MariaDB / MySQL
