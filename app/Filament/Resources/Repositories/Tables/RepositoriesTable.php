@@ -107,7 +107,7 @@ class RepositoriesTable
                             $schema->fill(state: [
                                 'id' => $client->id,
                                 'secret' => $client->plainSecret,
-                                'grant_types' => $client->grant_types, /** @phpstan-ignore-line */
+                                'grant_types' => $client->grant_types,
                             ]);
                         })
                         ->schema(OauthClientForm::getComponents())
